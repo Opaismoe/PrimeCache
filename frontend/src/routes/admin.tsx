@@ -76,9 +76,7 @@ export const Route = createFileRoute('/admin')({
 
 type FormMode = { mode: 'add' } | { mode: 'edit'; index: number } | null;
 type PendingConfirm =
-  | { type: 'delete-group'; name: string }
-  | { type: 'delete-history'; group?: string }
-  | null;
+  { type: 'delete-group'; name: string } | { type: 'delete-history'; group?: string } | null;
 
 function AdminPage() {
   const { section } = Route.useSearch();
